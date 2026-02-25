@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+dist/
+
+# Java / Maven
+target/
+*.class
+
+# Environment files
+.env
